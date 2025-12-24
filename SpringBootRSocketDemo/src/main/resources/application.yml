@@ -1,0 +1,7 @@
+#指定要监听的端口
+spring:
+  rsocket:
+    server:
+      port: 7000
+      transport: websocket
+      mapping-path: /rsocket

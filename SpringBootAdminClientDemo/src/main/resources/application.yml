@@ -1,0 +1,23 @@
+server:
+  port: 9001
+spring:
+  boot:
+    admin:
+      client:
+        url: http://localhost:9090
+
+# 监控端点配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"  # 暴露所有端点
+      base-path: /actuator  # 端点路径
+  endpoint:
+    health:
+      show-details: always
+    info:
+      enabled: true
+  health:
+    db:
+      enabled: false  # 如果没配置数据库可以禁用
